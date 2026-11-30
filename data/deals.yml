@@ -395,17 +395,17 @@ deals:
   - vendor: GenAI Security Lab
     category: labs
     offer: 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps
-    discount: "40% off the 4-Month Pass and the first year of the yearly plan"
+    discount: "40% off the 4-Month Pass and the first year of the yearly plan, plus 1 free GSCP certification attempt ($199) with the yearly plan"
     code: ""
-    ends: 2026-11-30
+    ends: 2026-12-07
+    notes: "Auto-applied, extended to Dec 7 (23:59 UTC). 7-day money-back guarantee."
     url: https://genaisecuritylab.com/pricing
     source: vendor
     featured: true
     featured_note: "Annual members get an extra 25% off certs (GSCP $149.25, GSCE $299.25)."
     logo: assets/logos/genai-security-lab.png
     logo_dark: assets/logos/genai-security-lab-dark.png
-    notes: "Auto-applied, ends Nov 30. Discounts don't stack: you get the larger one. 7-day money-back guarantee."
-    last_checked: 2026-11-24
+    last_checked: 2026-11-30
 
   - vendor: LabEx
     category: labs
