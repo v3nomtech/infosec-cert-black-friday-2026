@@ -20,7 +20,7 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**25 live** · **0 upcoming** · **14 not announced yet** · 12 expired — _statuses auto-refreshed Dec 01, 2026_
+**26 live** · **0 upcoming** · **14 not announced yet** · 11 expired — _statuses auto-refreshed Dec 01, 2026_
 
 ## ⭐ Featured deals
 
@@ -46,6 +46,7 @@
 | ✅ Live | **[CloudBreach](https://cloudbreach.io/blackfriday)** | Advanced offensive Azure & AWS Security Trainings and Certifications<br><sub>OASP, OAWSP, OASE</sub> | 30% off | `BlackFriday26` | Dec 07, 2026 | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/bundles)** | 40+ red/blue/cloud/AI-security certification courses + themed bundles<br><sub>CRTA, AI-RTA, MCRTA, CRTS v2, CARTS, AzRTS, GCRTS, CCDA, CTIA</sub><br><sub>ℹ️ No code needed for bundles/courses. Extra 10% off carts ≥ $99 and 20% off ≥ $149 (code required). Premium Membership $1,999 → $1,499, All Access $1,799 → $999 (code given at checkout). End date not published.</sub> | Up to 91% off — most courses $9, cloud red team $49, bundles $29–$149 | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[HackTricks Training](https://hacktricks-training.com/bundles/)** | Cloud red team course bundles (AWS / GCP / Azure)<br><sub>ARTE, ARTA, GRTE, GRTA, AzRTE, AzRTA</sub><br><sub>ℹ️ Prices in EUR. End date not published. Community lists also report 20% off single courses and 15% off labs & exams — not shown on the vendor site.</sub> | Extra 10% off bundles on top of the 25% bundle discount (e.g. €4,396 → €2,857) | _auto_ | — | ✔️ vendor |
+| ✅ Live | **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** | AI Security Certification<br><sub>ℹ️ Hands-on AI Security training from trainers who presented at Northsec, Defcon and Blackhat. Code msec-bf20 at checkout; offer ends Jan 4, 2027.</sub> | 20% off | `msec-bf20` | Jan 04, 2027 | ✔️ vendor |
 | ✅ Live | **[OffSec](https://www.offsec.com/products/learn-one/)** | Learn One annual subscription (one 200/300-level course + labs + 2 exam attempts)<br><sub>OSCP+, OSEP, OSWE, OSED, OSWA, OSDA, OSTH, OSIR</sub><br><sub>ℹ️ "Level 20" anniversary promo, auto-applied. Ends Jan 4, 23:59 EST. New and existing individual learners only (not org admins). Learn One only — Course + Cert Bundle ($1,749) and CyberCore ($899) are full price.</sub> | $550 off (20%) — $2,749 → $2,199/year | _auto_ | Jan 04, 2027 | ✔️ vendor |
 | ✅ Live | **[RedTeamLeaders](https://courses.redteamleaders.com/catalog)** | Hacking labs and certifications<br><sub>ℹ️ Prices in BRL (R$). End date not published (community lists say Nov 30).</sub> | 50% off | `BLACKFRIDAY50` | — | ✔️ vendor |
 | ✅ Live | **[The SecOps Group (PentestingExams)](https://pentestingexams.com/offer)** | All pentesting certification exams<br><sub>CAPen, CNPen, C-APIPen, CAPenX, CRTeamerX, C-ADPenX, CCPenX-AWS</sub><br><sub>ℹ️ End date not published.</sub> | 90% off — $330 exams → $33, $528 exams → $53 | `BF-90` | — | ✔️ vendor |
@@ -108,7 +109,6 @@ These vendors usually run a Black Friday promo but haven't announced 2026 terms.
 | [CYBRIXEN](https://cybrixen.com) | All CYBRIXEN cybersecurity certifications | 70% off | Nov 27, 2026 |
 | [Just Hacking Training](https://www.justhacking.com/deals/) | Everything — courses, paths, CTFs | 25% off | Nov 30, 2026 |
 | [MalDev Academy](https://maldevacademy.com/) | Malware development courses | 25% off | Nov 30, 2026 |
-| [Modern Security](https://www.modernsecurity.io/courses/ai-security-certification) | AI Security Certification | 20% off | Nov 30, 2026 |
 | [OnlySecurity](https://onlysecurity.com/black-friday/) | Paid courses, first month/year of Plus or Max, All Access pass | 15% off | Nov 30, 2026 |
 | [Practical DevSecOps](https://www.practical-devsecops.com/black-friday-sale-2026/) | All certifications + 2/3-cert bundles (DevSecOps, AI/MCP security, cloud-native, API, threat modelling, supply chain) | 15% off every cert (e.g. CDP $899 → $764.15), up to $600 off bundles | Nov 30, 2026 |
 | [SecurityPaths Academy](https://academy.securitypaths.com/courses) | Certified WiFiChallenge Professional (Wi-Fi pentesting) and Certified Recon Professional (recon) courses with exam | 25% off | Nov 30, 2026 |
