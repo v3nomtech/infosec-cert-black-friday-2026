@@ -508,19 +508,24 @@
   {
     "vendor": "GenAI Security Lab",
     "category": "labs",
-    "offer": "200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps",
-    "discount": "Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan.",
+    "offer": "200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications",
+    "certs": [
+      "GSCP",
+      "GSCE"
+    ],
+    "discount": "Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99",
     "code": "",
-    "ends": "2026-12-07",
+    "ends": "2026-12-31",
     "url": "https://genaisecuritylab.com/pricing",
     "source": "vendor",
     "featured": true,
-    "featured_note": "Annual members get an extra 25% off certs (GSCP $149.25, GSCE $299.25).",
+    "pinned": true,
+    "featured_note": "Yearly members get a further 25% off certs (GSCP $149.25, GSCE $299.25); students get 40% off.",
     "logo": "assets/logos/genai-security-lab.png",
     "logo_dark": "assets/logos/genai-security-lab-dark.png",
-    "notes": "Auto-applied, ends Nov 30. Discounts don't stack: you get the larger one. 7-day money-back guarantee.",
-    "last_checked": "2026-11-24",
-    "status": "❌ Expired"
+    "notes": "No code needed. Launch prices end Dec 31; plan prices are standing.",
+    "last_checked": "2026-12-08",
+    "status": "✅ Live"
   },
   {
     "vendor": "LabEx",
