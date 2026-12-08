@@ -109,6 +109,10 @@ def validate(deals: list[dict]) -> list[str]:
             errors.append(f"{tag}: 'featured' must be true or false")
         if d.get("featured") and d.get("expected"):
             errors.append(f"{tag}: watchlist (expected) deals can't be featured")
+        if "pinned" in d and not isinstance(d["pinned"], bool):
+            errors.append(f"{tag}: 'pinned' must be true or false")
+        if d.get("pinned") and not d.get("featured"):
+            errors.append(f"{tag}: 'pinned' needs 'featured: true'")
         for key in ("logo", "logo_dark"):
             if d.get(key) and not (ROOT / str(d[key])).is_file():
                 errors.append(f"{tag}: '{key}' file not found: {d[key]}")
@@ -135,19 +139,22 @@ def render(deals: list[dict], today: dt.date) -> str:
         f"{len(expired)} expired — _statuses auto-refreshed {today:%b %d, %Y}_\n"
     )
 
+    # Pinned featured deals stay in the block even after they expire.
     featured = sorted(
-        (r for r in rows if r[1].get("featured") and r[0][0] in ("0", "1", "2")),
-        key=lambda r: (r[0][0], r[1]["vendor"].lower()),
+        (r for r in rows if r[1].get("featured") and (r[1].get("pinned") or r[0][0] in ("0", "1", "2"))),
+        key=lambda r: (not r[1].get("pinned"), r[0][0], r[1]["vendor"].lower()),
     )
     if featured:
         out.append("## ⭐ Featured deals\n")
         out.append("> Hand-picked by the maintainer: the best value right now.\n")
         out.append("| Vendor | Deal | Code | Ends | Status |")
         out.append("|---|---|---|---|---|")
-        for (_, label), d in featured:
+        for (key, label), d in featured:
             certs = f"<br><sub>{', '.join(d['certs'])}</sub>" if d.get("certs") else ""
             note = f"<br><sub>⭐ {cell(d['featured_note'])}</sub>" if d.get("featured_note") else ""
             code = f"`{cell(d['code'])}`" if d.get("code") else "_auto_"
+            if d.get("pinned"):
+                label = f"📌 Pinned · ended {as_date(d['ends']):%b %d}" if key == "5" else f"📌 {label}"
             out.append(
                 f"| {logo_html(d)}**[{cell(d['vendor'])}]({d['url']})**{certs} | {cell(d['discount'])}{note} "
                 f"| {code} | {fmt_date(d.get('ends'))} | {label} |"
@@ -218,7 +225,7 @@ def export(deals: list[dict], today: dt.date) -> None:
         clean.append(row)
     (ROOT / "data" / "deals.json").write_text(json.dumps(clean, indent=2, ensure_ascii=False) + "\n")
     fields = ["status", "vendor", "category", "offer", "certs", "discount", "code",
-              "starts", "ends", "url", "source", "source_url", "featured", "featured_note", "logo", "logo_dark", "last_year", "notes", "last_checked"]
+              "starts", "ends", "url", "source", "source_url", "featured", "featured_note", "pinned", "logo", "logo_dark", "last_year", "notes", "last_checked"]
     with open(ROOT / "data" / "deals.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
